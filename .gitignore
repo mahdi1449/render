@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+ai/**/.venv/
+ai/**/__pycache__/
+ai/**/*.pkl
+ai/**/*.joblib
